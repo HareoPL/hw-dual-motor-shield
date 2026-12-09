@@ -1,1 +1,8 @@
-kicad/motor_sheld/motor_sheld-backups/*
+
+backups/
+*-backups/
+fp-info-cache
+~*.lck
+*.lck
+*.kicad_prl
+*-save.kicad_*
